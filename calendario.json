@@ -1,0 +1,28 @@
+{
+ "conta_instagram": "17841400967712822",
+ "perfil": "@gabrielmanzoni",
+ "fuso": "America/Sao_Paulo",
+ "regra": "Publicar somente itens com status 'aprovado', na data e hora indicadas.",
+ "posts": [
+  {
+   "id": "09",
+   "data": "2026-12-22",
+   "hora": "08:00",
+   "tipo": "reel",
+   "status": "aguardando",
+   "titulo": "Tanque de Betesda",
+   "video_url": "https://raw.githubusercontent.com/emerbarbosa/midia-origem/main/09_tanque-de-betesda.mp4",
+   "legenda": "Por que Jesus curou só um homem no tanque de Betesda?\n\nEra o maior hospital da época, cheio de gente doente. Jesus passou a noite em oração, foi até lá e parou em uma pessoa só. Ele sabia qual era a missão daquele dia, e por isso não tinha crise.\n\nFora da origem, a gente vive tentando fazer o que não foi chamado pra fazer.\n\nVocê sabe pra que foi chamado? 👇\n\n#propósito #chamado #betesda #fé #identidade"
+  },
+  {
+   "id": "02",
+   "data": "2026-12-23",
+   "hora": "12:00",
+   "tipo": "reel",
+   "status": "aguardando",
+   "titulo": "A vida é um jardim",
+   "video_url": "https://raw.githubusercontent.com/emerbarbosa/midia-origem/main/02_a-vida-e-um-jardim.mp4",
+   "legenda": "Por que a sua vida não melhora mesmo você se esforçando?\n\nA vida é um jardim. Pra ficar bonita dá trabalho. Pra ficar feia, basta parar. O processo tritura, tira o que a gente nem precisava carregar e forja quem a gente é. A mudança interna não tem pausa.\n\nO que você precisa arrancar do seu jardim antes de 2027? 👇\n\n#mudançainterna #processo #autoconhecimento #crescimentopessoal #fé"
+  }
+ ]
+}
